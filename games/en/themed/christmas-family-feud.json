@@ -1,0 +1,431 @@
+{
+  "rounds": [
+    {
+      "question": "Name Something You Put On Top Of A Christmas Tree",
+      "multiply": 1,
+      "answers": [
+        {
+          "ans": "Star",
+          "pnt": 42
+        },
+        {
+          "ans": "Angel",
+          "pnt": 28
+        },
+        {
+          "ans": "Bow",
+          "pnt": 9
+        },
+        {
+          "ans": "Santa Hat",
+          "pnt": 6
+        },
+        {
+          "ans": "Snowflake",
+          "pnt": 5
+        },
+        {
+          "ans": "Lights",
+          "pnt": 4
+        },
+        {
+          "ans": "The Cat",
+          "pnt": 3
+        }
+      ]
+    },
+    {
+      "question": "Name A Christmas Movie",
+      "multiply": 1,
+      "answers": [
+        {
+          "ans": "Home Alone",
+          "pnt": 30
+        },
+        {
+          "ans": "Elf",
+          "pnt": 22
+        },
+        {
+          "ans": "A Christmas Story",
+          "pnt": 14
+        },
+        {
+          "ans": "The Grinch",
+          "pnt": 12
+        },
+        {
+          "ans": "The Polar Express",
+          "pnt": 8
+        },
+        {
+          "ans": "It's A Wonderful Life",
+          "pnt": 6
+        },
+        {
+          "ans": "Miracle On 34th Street",
+          "pnt": 4
+        },
+        {
+          "ans": "The Santa Clause",
+          "pnt": 3
+        }
+      ]
+    },
+    {
+      "question": "Name Something Kids Leave Out For Santa",
+      "multiply": 1,
+      "answers": [
+        {
+          "ans": "Cookies",
+          "pnt": 48
+        },
+        {
+          "ans": "Milk",
+          "pnt": 30
+        },
+        {
+          "ans": "Carrots",
+          "pnt": 9
+        },
+        {
+          "ans": "A Letter",
+          "pnt": 5
+        },
+        {
+          "ans": "Hot Chocolate",
+          "pnt": 3
+        },
+        {
+          "ans": "Candy Canes",
+          "pnt": 2
+        }
+      ]
+    },
+    {
+      "question": "Name Something Families Argue About On Christmas",
+      "multiply": 1,
+      "answers": [
+        {
+          "ans": "TV Remote",
+          "pnt": 22
+        },
+        {
+          "ans": "Who Opens Presents First",
+          "pnt": 18
+        },
+        {
+          "ans": "Board Game Rules",
+          "pnt": 16
+        },
+        {
+          "ans": "Thermostat",
+          "pnt": 12
+        },
+        {
+          "ans": "Last Slice Of Pie",
+          "pnt": 10
+        },
+        {
+          "ans": "Who Does The Dishes",
+          "pnt": 9
+        },
+        {
+          "ans": "Where To Sit",
+          "pnt": 6
+        },
+        {
+          "ans": "The Music",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "question": "Name Something You'd Find In A Christmas Stocking",
+      "multiply": 2,
+      "answers": [
+        {
+          "ans": "Candy",
+          "pnt": 36
+        },
+        {
+          "ans": "Socks",
+          "pnt": 14
+        },
+        {
+          "ans": "Gift Cards",
+          "pnt": 12
+        },
+        {
+          "ans": "Small Toys",
+          "pnt": 10
+        },
+        {
+          "ans": "Oranges",
+          "pnt": 8
+        },
+        {
+          "ans": "Coal",
+          "pnt": 7
+        },
+        {
+          "ans": "Lip Balm",
+          "pnt": 5
+        },
+        {
+          "ans": "Toothbrush",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "question": "Name A Reason You'd End Up On Santa's Naughty List",
+      "multiply": 2,
+      "answers": [
+        {
+          "ans": "Fighting With Siblings",
+          "pnt": 32
+        },
+        {
+          "ans": "Not Listening To Parents",
+          "pnt": 22
+        },
+        {
+          "ans": "Lying",
+          "pnt": 15
+        },
+        {
+          "ans": "Messy Room",
+          "pnt": 10
+        },
+        {
+          "ans": "Skipping Chores",
+          "pnt": 8
+        },
+        {
+          "ans": "Peeking At Presents",
+          "pnt": 7
+        },
+        {
+          "ans": "Eating Santa's Cookies",
+          "pnt": 3
+        }
+      ]
+    },
+    {
+      "question": "Name Something You Do When It Snows",
+      "multiply": 2,
+      "answers": [
+        {
+          "ans": "Build A Snowman",
+          "pnt": 38
+        },
+        {
+          "ans": "Snowball Fight",
+          "pnt": 22
+        },
+        {
+          "ans": "Sledding",
+          "pnt": 15
+        },
+        {
+          "ans": "Snow Angels",
+          "pnt": 9
+        },
+        {
+          "ans": "Drink Hot Chocolate",
+          "pnt": 7
+        },
+        {
+          "ans": "Shovel",
+          "pnt": 5
+        },
+        {
+          "ans": "Stay Inside",
+          "pnt": 3
+        }
+      ]
+    },
+    {
+      "question": "Name Something Families Do Together On Christmas Morning",
+      "multiply": 3,
+      "answers": [
+        {
+          "ans": "Open Presents",
+          "pnt": 46
+        },
+        {
+          "ans": "Eat Breakfast",
+          "pnt": 18
+        },
+        {
+          "ans": "Go To Church",
+          "pnt": 10
+        },
+        {
+          "ans": "Take Pictures",
+          "pnt": 8
+        },
+        {
+          "ans": "Open Stockings",
+          "pnt": 7
+        },
+        {
+          "ans": "Watch A Movie",
+          "pnt": 4
+        },
+        {
+          "ans": "Play With New Toys",
+          "pnt": 3
+        },
+        {
+          "ans": "Stay In Pajamas",
+          "pnt": 2
+        }
+      ]
+    }
+  ],
+  "final_round": [
+    {
+      "question": "Name A Christmas Cookie",
+      "answers": [
+        [
+          "Sugar Cookies",
+          34
+        ],
+        [
+          "Gingerbread",
+          28
+        ],
+        [
+          "Chocolate Chip",
+          12
+        ],
+        [
+          "Snickerdoodle",
+          9
+        ],
+        [
+          "Peanut Butter Blossom",
+          7
+        ]
+      ]
+    },
+    {
+      "question": "Name One Of Santa's Reindeer",
+      "answers": [
+        [
+          "Rudolph",
+          48
+        ],
+        [
+          "Dasher",
+          14
+        ],
+        [
+          "Comet",
+          10
+        ],
+        [
+          "Blitzen",
+          9
+        ],
+        [
+          "Prancer",
+          7
+        ],
+        [
+          "Dancer",
+          5
+        ]
+      ]
+    },
+    {
+      "question": "Name Something You Wear In Winter",
+      "answers": [
+        [
+          "Gloves",
+          30
+        ],
+        [
+          "Scarf",
+          24
+        ],
+        [
+          "Beanie",
+          20
+        ],
+        [
+          "Coat",
+          14
+        ],
+        [
+          "Boots",
+          8
+        ]
+      ]
+    },
+    {
+      "question": "Name Something That's Red At Christmas",
+      "answers": [
+        [
+          "Santa's Suit",
+          32
+        ],
+        [
+          "Rudolph's Nose",
+          22
+        ],
+        [
+          "Ornaments",
+          14
+        ],
+        [
+          "Candy Canes",
+          12
+        ],
+        [
+          "Poinsettias",
+          8
+        ],
+        [
+          "Bows",
+          6
+        ]
+      ]
+    },
+    {
+      "question": "Name A Christmas Song",
+      "answers": [
+        [
+          "Jingle Bells",
+          34
+        ],
+        [
+          "Rudolph The Red-Nosed Reindeer",
+          20
+        ],
+        [
+          "Silent Night",
+          14
+        ],
+        [
+          "All I Want For Christmas Is You",
+          12
+        ],
+        [
+          "Frosty The Snowman",
+          8
+        ],
+        [
+          "Deck The Halls",
+          6
+        ]
+      ]
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}
