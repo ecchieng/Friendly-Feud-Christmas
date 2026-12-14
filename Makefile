@@ -24,13 +24,13 @@ build-allinone:
 build-backend:
 	set -x
 	docker build \
-		--build-context=games=$(CURDIR)/games \
+		--build-context=games="$(CURDIR)/games" \
 		-t ${docker_registry}/famf-server:latest ./backend
 
 build-backend-dev:
 	set -x
 	docker build \
-		--build-context=games=$(CURDIR)/games \
+		--build-context=games="$(CURDIR)/games" \
 		-t ${docker_registry}/famf-server:dev --target dev ./backend
 		
 build: build-frontend build-backend build-allinone
@@ -58,10 +58,10 @@ dev-down-clean:
 	docker compose -p famf -f ./docker/docker-compose-dev.yaml down -v
 
 e2e: dev-background
-	bash -c 'set -e; trap "docker compose -p famf -f $(CURDIR)/docker/docker-compose-dev.yaml down" EXIT; npm ci; cd e2e; npx playwright test --config playwright.config.ts'
+	bash -c 'set -e; trap "docker compose -p famf -f \"$(CURDIR)/docker/docker-compose-dev.yaml\" down" EXIT; npm ci; cd e2e; npx playwright test --config playwright.config.ts'
 
 e2e-ui: dev-background
-	bash -c 'set -e; trap "docker compose -p famf -f $(CURDIR)/docker/docker-compose-dev.yaml down" EXIT; npm install; cd e2e; npx playwright test --ui'
+	bash -c 'set -e; trap "docker compose -p famf -f \"$(CURDIR)/docker/docker-compose-dev.yaml\" down" EXIT; npm install; cd e2e; npx playwright test --ui'
 
 e2e-prod:
 	cd e2e && npm install && npx playwright test --ui --config playwright-prod.config.js
