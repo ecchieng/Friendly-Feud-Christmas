@@ -39,14 +39,17 @@ export default function TitleStage({ game, room, hostPassword }: TitleStageProps
             {t("Join info is hidden on the title screen")}
           </p>
         ) : (
-          <div className="grid w-full grid-cols-3 gap-3">
-            {[0, 1].map((team) => (
+          <div
+            className="grid w-full gap-3"
+            style={{ gridTemplateColumns: `repeat(${game.teams.length + 1}, minmax(0, 1fr))` }}
+          >
+            {game.teams.map((teamData, team) => (
               <div
                 key={`title-team-${team}`}
-                className={`flex min-w-0 flex-col rounded-xl bg-secondary-500 p-2 text-center shadow ${team === 1 ? "order-3" : ""}`}
+                className={`flex min-w-0 flex-col rounded-xl bg-secondary-500 p-2 text-center shadow ${team >= game.teams.length / 2 ? "order-3" : ""}`}
               >
                 <p className="truncate text-lg font-bold text-foreground">
-                  {getTeamDisplayName(game.teams[team].name, team, t)}
+                  {getTeamDisplayName(teamData.name, team, t)}
                 </p>
                 <div className="flex flex-row flex-wrap justify-center gap-1">
                   {teamPlayers(game, team).map((name, i) => (

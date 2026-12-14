@@ -131,6 +131,10 @@ export interface Answer {
   trig: boolean;
   ans: string;
   pnt: number;
+  /** Team that got this answer's points directly. Unset means the points are in the round pot. */
+  awarded_team?: number | null;
+  /** Points that were given, so they can be taken back even if the multiplier changed since. */
+  awarded_points?: number;
 }
 
 export interface Round {

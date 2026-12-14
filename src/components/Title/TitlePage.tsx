@@ -37,6 +37,15 @@ export default function TitlePage({ game }: TitlePageProps) {
   }
 
   const showAvatars = avatarsEnabled(game);
+  const teamCards = game.teams.map((team, index) => (
+    <Team key={`title-team-${index}`} team={team.name} players={returnTeamMates(index)} showAvatars={showAvatars} />
+  ));
+  const middle = Math.ceil(teamCards.length / 2);
+  // With many teams the columns get narrow, so the room code takes the width it needs.
+  const titleColumns =
+    teamCards.length === 2
+      ? "repeat(3, minmax(0, 1fr))"
+      : `repeat(${middle}, minmax(0, 1fr)) auto repeat(${teamCards.length - middle}, minmax(0, 1fr))`;
 
   return (
     <div className="title-page-background min-w-screen flex min-h-screen flex-col items-center justify-center bg-gradient-to-t from-primary-900 via-primary-200 to-primary-900 py-5">
@@ -68,15 +77,16 @@ export default function TitlePage({ game }: TitlePageProps) {
 
       {!game.settings.hide_join_info && (
         <div
-          className="grid h-[200px] grid-cols-3 gap-4 2xl:h-[250px]"
+          className="grid h-[200px] gap-4 2xl:h-[250px]"
           style={{
+            gridTemplateColumns: titleColumns,
             width: `${titleSize}%`,
             transition: "width 2s",
           }}
         >
-          <Team team={game.teams[0].name} players={returnTeamMates(0)} showAvatars={showAvatars} />
+          {teamCards.slice(0, middle)}
           <RoomCode code={game.room} />
-          <Team team={game.teams[1].name} players={returnTeamMates(1)} showAvatars={showAvatars} />
+          {teamCards.slice(middle)}
         </div>
       )}
     </div>

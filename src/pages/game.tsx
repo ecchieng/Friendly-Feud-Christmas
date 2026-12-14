@@ -349,15 +349,23 @@ export default function GamePage() {
         console.error("Invalid round index or missing round data:", game.round, game.rounds);
         gameSession = <div>Error: Invalid round data</div>;
       } else {
+        // Teams sit on both sides of the board, so it stays as big as possible on a TV.
+        const teamsOnLeft = Math.ceil(game.teams.length / 2);
+        const teamColumn = (from: number, to: number) =>
+          game.teams
+            .slice(from, to)
+            .map((_, i) => (
+              <TeamName key={`team-${from + i}`} game={game} team={from + i} showPlayers={game.teams.length === 2} />
+            ));
         gameSession = (
           <div className="h-screen w-screen p-[2vw]">
             <ScaleToFit contain className="flex h-full w-full items-center justify-center">
               <div className="flex flex-col items-center gap-3">
                 <Round game={game} />
                 <div className="grid items-center gap-6" style={{ gridTemplateColumns: "192px auto 192px" }}>
-                  <TeamName game={game} team={0} showPlayers />
+                  <div className="flex flex-col gap-6">{teamColumn(0, teamsOnLeft)}</div>
                   <QuestionBoard round={currentRoundData} />
-                  <TeamName game={game} team={1} showPlayers />
+                  <div className="flex flex-col gap-6">{teamColumn(teamsOnLeft, game.teams.length)}</div>
                 </div>
               </div>
             </ScaleToFit>

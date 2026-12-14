@@ -31,6 +31,7 @@ export default function AdminPage({ ws, game, setGame, room, quitGame, playerId 
   const { hostPassword } = useContext(GameContext);
 
   const [pointsGiven, setPointsGiven] = useState(false);
+  const [pointsTarget, setPointsTarget] = useState<number | null>(null);
   const [setupOpen, setSetupOpen] = useState(false);
   const [timerValue, setTimerValue] = useState(0);
   const [gameSelector, setGameSelector] = useState<string[]>([]);
@@ -160,7 +161,15 @@ export default function AdminPage({ ws, game, setGame, room, quitGame, playerId 
       />
     );
   } else {
-    stage = <RoundStage {...controls} pointsGiven={pointsGiven} setPointsGiven={setPointsGiven} />;
+    stage = (
+      <RoundStage
+        {...controls}
+        pointsGiven={pointsGiven}
+        setPointsGiven={setPointsGiven}
+        pointsTarget={pointsTarget}
+        setPointsTarget={setPointsTarget}
+      />
+    );
   }
 
   return (

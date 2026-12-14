@@ -35,8 +35,9 @@ export default function ScreenNav({ game, updateGame, send, resetPointsGiven }: 
       g.title = false;
       g.is_final_round = false;
       g.is_final_second = false;
-      g.teams[0].mistakes = 0;
-      g.teams[1].mistakes = 0;
+      g.teams.forEach((team) => {
+        team.mistakes = 0;
+      });
     });
     resetPointsGiven();
   }

@@ -94,7 +94,12 @@ The host screen always shows what is on the TV right now, with the buttons you n
 
 You can read every answer on your screen. Answers the TV is still hiding have a **dashed outline** and say _Hidden - click to reveal_. Click an answer to reveal it on the TV, with a sound. Click it again to hide it.
 
-Each revealed answer adds its points to the round's **Points** box.
+**Points go to** decides who scores an answer when you reveal it:
+
+- **Round pot** adds it to the round's **Points** box. Give the whole pot to one team at the end with **Give N points**.
+- **A team** scores it right away, multiplier included. Use this when teams take turns guessing.
+
+Gave it to the wrong team? Use the menu under the revealed answer to move its points. Hiding an answer takes its points back.
 
 ### Strikes and points
 
@@ -108,7 +113,9 @@ Each revealed answer adds its points to the round's **Points** box.
   <Control name="Show X (no strike)">
     Flashes the X on the TV without counting a strike. Handy for a wrong face-off answer.
   </Control>
-  <Control name="Reset Strikes">Clears both teams' strikes.</Control>
+  <Control name="Remove a strike">The arrow next to **Strike** takes back that team's last strike.</Control>
+  <Control name="− and +">Type an amount to subtract from or add to a team's score, for bonuses, penalties and fixes.</Control>
+  <Control name="Reset Strikes">Clears every team's strikes.</Control>
   <Control name="Points multiplier">
     Multiplies every answer's points this round. Use <Kbd>+</Kbd> to make a round worth double or triple.
   </Control>
@@ -120,7 +127,7 @@ Each revealed answer adds its points to the round's **Points** box.
 When a player buzzes, their team's panel lights up with their name, and the full order appears in **Buzzer Order** with how fast each player was. Press **Clear Buzzers** to let everyone buzz again. Moving to another round also clears them.
 
 <Callout type="tip">
-  Pressing **Next Round** clears both teams' strikes and the buzzers, so each round starts fresh.
+  Pressing **Next Round** clears every team's strikes and the buzzers, so each round starts fresh.
 </Callout>
 
 ### Players
@@ -186,7 +193,7 @@ Press **Game Setup** in the top bar to open the settings. Changes show up on the
 />
 
 <ControlList>
-  <Control name="Teams">Team names and scores. Change a score here to fix a mistake.</Control>
+  <Control name="Teams">Choose 2 to 5 teams, and set their names and scores.</Control>
   <Control name="Title screen">
     The title text, a logo image (PNG, JPEG or GIF, under 2MB), and **Hide Join Info** to hide the room code and teams
     on the title screen.
@@ -324,6 +331,6 @@ The host screen, the game window and players' phones reconnect by themselves: if
 
 ### A score is wrong
 
-Open **Game Setup** and type the right number in the team's **Score** box.
+Use the **−** and **+** buttons on the team's panel, or open **Game Setup** and type the right number in the team's **Score** box.
 
 </HelpLayout>

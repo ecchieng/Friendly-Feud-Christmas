@@ -129,7 +129,7 @@ interface Player {
 
 export default function Players({ game, setGame, ws, room }: PlayersProps) {
   const { t } = useTranslation();
-  const teams: Player[][] = [[], []];
+  const teams: Player[][] = game.teams.map(() => []);
   Object.entries(game.registeredPlayers || []).forEach(([id, player]) => {
     if ("team" in player && player.team !== null) {
       teams[player.team]?.push({ id, name: player.name, hidden: player.hidden, avatar: player.avatar });
@@ -138,10 +138,10 @@ export default function Players({ game, setGame, ws, room }: PlayersProps) {
 
   return (
     <div id="playersList" className="flex flex-col gap-3">
-      {[0, 1].map((teamIndex) => (
+      {game.teams.map((teamData, teamIndex) => (
         <div key={`players-team-${teamIndex}`} className="flex flex-col gap-1">
           <p className="flex flex-row items-center justify-between text-sm font-bold uppercase text-foreground opacity-80">
-            <span className="truncate">{getTeamDisplayName(game.teams[teamIndex].name, teamIndex, t)}</span>
+            <span className="truncate">{getTeamDisplayName(teamData.name, teamIndex, t)}</span>
             <span>{teams[teamIndex].length}</span>
           </p>
           <TeamSection

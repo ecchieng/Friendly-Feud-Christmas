@@ -50,6 +50,9 @@ type answer struct {
 	Triggered bool   `json:"trig"`
 	Answer    string `json:"ans"`
 	Points    int    `json:"pnt"`
+	// Set when the host gave this answer's points straight to a team instead of the round pot
+	AwardedTeam   *int `json:"awarded_team,omitempty"`
+	AwardedPoints int  `json:"awarded_points,omitempty"`
 }
 
 type round struct {

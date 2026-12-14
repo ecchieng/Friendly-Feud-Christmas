@@ -61,7 +61,13 @@ interface TeamSettingsProps {
 const TEAM_INPUT_IDS = [
   { name: "teamOneNameInput", points: "teamOnePointsInput" },
   { name: "teamTwoNameInput", points: "teamTwoPointsInput" },
+  { name: "teamThreeNameInput", points: "teamThreePointsInput" },
+  { name: "teamFourNameInput", points: "teamFourPointsInput" },
+  { name: "teamFiveNameInput", points: "teamFivePointsInput" },
 ];
+const DEFAULT_TEAM_NAMES = ["Alpha", "Bravo", "Charlie", "Delta", "Echo"];
+const MIN_TEAMS = 2;
+const MAX_TEAMS = TEAM_INPUT_IDS.length;
 
 export function TeamSettings({ game, send, setGame }: TeamSettingsProps) {
   const { t } = useTranslation();
@@ -78,13 +84,55 @@ export function TeamSettings({ game, send, setGame }: TeamSettingsProps) {
     });
   }
 
+  function setTeamCount(count: number) {
+    const losingPoints = game.teams.slice(count).filter((team) => team.points !== 0);
+    if (
+      losingPoints.length > 0 &&
+      !window.confirm(
+        t("This removes {{names}} and their score. Continue?", {
+          names: losingPoints.map((team) => team.name).join(", "),
+        })
+      )
+    ) {
+      return;
+    }
+    const updatedGame = structuredClone(game);
+    updatedGame.teams = Array.from(
+      { length: count },
+      (_, i) => updatedGame.teams[i] ?? { name: DEFAULT_TEAM_NAMES[i], points: 0, mistakes: 0 }
+    );
+    // Answers scored by a removed team must not be charged to a team added later in its place.
+    updatedGame.rounds?.forEach((round) =>
+      round.answers.forEach((answer) => {
+        if (answer.awarded_team != null && answer.awarded_team >= count) answer.awarded_team = -1;
+      })
+    );
+    setGame(updatedGame);
+    send({ action: "data", data: updatedGame });
+  }
+
   return (
     <div className="flex flex-col gap-3">
+      <label className="flex flex-row items-center justify-between gap-2 font-semibold text-foreground">
+        {t("Number of teams")}
+        <select
+          id="teamCountSelect"
+          className={`${inputClass} w-20 text-center`}
+          value={game.teams.length}
+          onChange={(e) => setTeamCount(parseInt(e.target.value))}
+        >
+          {Array.from({ length: MAX_TEAMS - MIN_TEAMS + 1 }, (_, i) => MIN_TEAMS + i).map((count) => (
+            <option key={`team-count-${count}`} value={count}>
+              {count}
+            </option>
+          ))}
+        </select>
+      </label>
       <div className="grid grid-cols-[minmax(0,1fr)_5rem] gap-2 text-sm font-semibold text-foreground opacity-80">
         <span>{t("Team Name")}</span>
         <span>{t("Score")}</span>
       </div>
-      {TEAM_INPUT_IDS.map((ids, team) => (
+      {TEAM_INPUT_IDS.slice(0, game.teams.length).map((ids, team) => (
         <div key={ids.name} className="grid grid-cols-[minmax(0,1fr)_5rem] gap-2">
           <input
             id={ids.name}
