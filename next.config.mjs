@@ -6,6 +6,8 @@ const nextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   // Keep next dev from writing its own instructions into AGENTS.md.
   agentRules: false,
+  // Hide the dev tools badge so it does not cover buttons on the TV and phones.
+  devIndicators: false,
   // Phones on the home network open the game by IP address. Without this, next dev blocks their
   // live-update connection and the page reloads itself every ~40 seconds.
   allowedDevOrigins: ["192.168.*.*", "10.*.*.*"],
