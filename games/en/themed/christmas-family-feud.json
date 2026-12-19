@@ -1,219 +1,235 @@
 {
   "rounds": [
     {
-      "question": "Name Something You Put On Top Of A Christmas Tree",
+      "question": "Name Another Name For Santa Claus",
       "multiply": 1,
       "answers": [
         {
-          "ans": "Star",
-          "pnt": 42
-        },
-        {
-          "ans": "Angel",
-          "pnt": 28
-        },
-        {
-          "ans": "Bow",
-          "pnt": 9
-        },
-        {
-          "ans": "Santa Hat",
-          "pnt": 6
-        },
-        {
-          "ans": "Snowflake",
-          "pnt": 5
-        },
-        {
-          "ans": "Lights",
-          "pnt": 4
-        },
-        {
-          "ans": "The Cat",
-          "pnt": 3
-        }
-      ]
-    },
-    {
-      "question": "Name A Christmas Movie",
-      "multiply": 1,
-      "answers": [
-        {
-          "ans": "Home Alone",
-          "pnt": 30
-        },
-        {
-          "ans": "Elf",
-          "pnt": 22
-        },
-        {
-          "ans": "A Christmas Story",
-          "pnt": 14
-        },
-        {
-          "ans": "The Grinch",
-          "pnt": 12
-        },
-        {
-          "ans": "The Polar Express",
-          "pnt": 8
-        },
-        {
-          "ans": "It's A Wonderful Life",
-          "pnt": 6
-        },
-        {
-          "ans": "Miracle On 34th Street",
-          "pnt": 4
-        },
-        {
-          "ans": "The Santa Clause",
-          "pnt": 3
-        }
-      ]
-    },
-    {
-      "question": "Name Something Kids Leave Out For Santa",
-      "multiply": 1,
-      "answers": [
-        {
-          "ans": "Cookies",
-          "pnt": 48
-        },
-        {
-          "ans": "Milk",
-          "pnt": 30
-        },
-        {
-          "ans": "Carrots",
-          "pnt": 9
-        },
-        {
-          "ans": "A Letter",
-          "pnt": 5
-        },
-        {
-          "ans": "Hot Chocolate",
-          "pnt": 3
-        },
-        {
-          "ans": "Candy Canes",
-          "pnt": 2
-        }
-      ]
-    },
-    {
-      "question": "Name Something Families Argue About On Christmas",
-      "multiply": 1,
-      "answers": [
-        {
-          "ans": "TV Remote",
-          "pnt": 22
-        },
-        {
-          "ans": "Who Opens Presents First",
+          "ans": "Ded Moroz",
           "pnt": 18
         },
         {
-          "ans": "Board Game Rules",
+          "ans": "Babbo Natale",
           "pnt": 16
         },
         {
-          "ans": "Thermostat",
-          "pnt": 12
-        },
-        {
-          "ans": "Last Slice Of Pie",
-          "pnt": 10
-        },
-        {
-          "ans": "Who Does The Dishes",
-          "pnt": 9
-        },
-        {
-          "ans": "Where To Sit",
-          "pnt": 6
-        },
-        {
-          "ans": "The Music",
-          "pnt": 4
-        }
-      ]
-    },
-    {
-      "question": "Name Something You'd Find In A Christmas Stocking",
-      "multiply": 2,
-      "answers": [
-        {
-          "ans": "Candy",
-          "pnt": 36
-        },
-        {
-          "ans": "Socks",
+          "ans": "Père Noël",
           "pnt": 14
         },
         {
-          "ans": "Gift Cards",
+          "ans": "Sinterklaas",
+          "pnt": 14
+        },
+        {
+          "ans": "Papá Noel",
           "pnt": 12
         },
         {
-          "ans": "Small Toys",
+          "ans": "Kris Kringle",
           "pnt": 10
         },
         {
-          "ans": "Oranges",
+          "ans": "Father Christmas",
+          "pnt": 10
+        },
+        {
+          "ans": "Saint Nick",
+          "pnt": 6
+        }
+      ]
+    },
+    {
+      "question": "Name A Character From The Movie Home Alone",
+      "multiply": 1,
+      "answers": [
+        {
+          "ans": "Fuller",
+          "pnt": 24
+        },
+        {
+          "ans": "Uncle Frank",
+          "pnt": 18
+        },
+        {
+          "ans": "Old Man Marley",
+          "pnt": 16
+        },
+        {
+          "ans": "Buzz",
+          "pnt": 12
+        },
+        {
+          "ans": "Kate (Mom)",
+          "pnt": 10
+        },
+        {
+          "ans": "Harry",
           "pnt": 8
         },
         {
-          "ans": "Coal",
-          "pnt": 7
+          "ans": "Marv",
+          "pnt": 8
         },
         {
-          "ans": "Lip Balm",
-          "pnt": 5
-        },
-        {
-          "ans": "Toothbrush",
+          "ans": "Kevin",
           "pnt": 4
         }
       ]
     },
     {
-      "question": "Name A Reason You'd End Up On Santa's Naughty List",
-      "multiply": 2,
+      "question": "Name An Ingredient In Eggnog",
+      "multiply": 1,
       "answers": [
         {
-          "ans": "Fighting With Siblings",
-          "pnt": 32
+          "ans": "Cinnamon",
+          "pnt": 24
         },
         {
-          "ans": "Not Listening To Parents",
-          "pnt": 22
+          "ans": "Vanilla",
+          "pnt": 20
         },
         {
-          "ans": "Lying",
-          "pnt": 15
+          "ans": "Nutmeg",
+          "pnt": 16
         },
         {
-          "ans": "Messy Room",
+          "ans": "Cream",
+          "pnt": 12
+        },
+        {
+          "ans": "Rum / Brandy / Bourbon",
           "pnt": 10
         },
         {
-          "ans": "Skipping Chores",
+          "ans": "Sugar",
           "pnt": 8
         },
         {
-          "ans": "Peeking At Presents",
-          "pnt": 7
+          "ans": "Milk",
+          "pnt": 6
         },
         {
-          "ans": "Eating Santa's Cookies",
-          "pnt": 3
+          "ans": "Eggs",
+          "pnt": 4
         }
       ]
     },
     {
-      "question": "Name the Guy's Favorite Restaurant",
+      "question": "Name A Character From A Christmas Carol",
+      "multiply": 1,
+      "answers": [
+        {
+          "ans": "Belle",
+          "pnt": 20
+        },
+        {
+          "ans": "Mr. Fezziwig",
+          "pnt": 18
+        },
+        {
+          "ans": "Fred (Nephew)",
+          "pnt": 16
+        },
+        {
+          "ans": "Jacob Marley",
+          "pnt": 12
+        },
+        {
+          "ans": "A Christmas Ghost",
+          "pnt": 12
+        },
+        {
+          "ans": "Bob Cratchit",
+          "pnt": 10
+        },
+        {
+          "ans": "Tiny Tim",
+          "pnt": 8
+        },
+        {
+          "ans": "Scrooge",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "question": "Name Something Mentioned In Twas The Night Before Christmas",
+      "multiply": 2,
+      "answers": [
+        {
+          "ans": "Pipe",
+          "pnt": 24
+        },
+        {
+          "ans": "Bowl Full Of Jelly",
+          "pnt": 20
+        },
+        {
+          "ans": "Sugarplums",
+          "pnt": 16
+        },
+        {
+          "ans": "A Mouse",
+          "pnt": 12
+        },
+        {
+          "ans": "Sleigh",
+          "pnt": 10
+        },
+        {
+          "ans": "Chimney",
+          "pnt": 8
+        },
+        {
+          "ans": "Reindeer",
+          "pnt": 6
+        },
+        {
+          "ans": "Stockings",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "question": "Name A Gift From The First Eight Days Of The Twelve Days Of Christmas",
+      "multiply": 2,
+      "answers": [
+        {
+          "ans": "Eight Maids A-Milking",
+          "pnt": 20
+        },
+        {
+          "ans": "Seven Swans A-Swimming",
+          "pnt": 18
+        },
+        {
+          "ans": "Six Geese A-Laying",
+          "pnt": 16
+        },
+        {
+          "ans": "Four Calling Birds",
+          "pnt": 14
+        },
+        {
+          "ans": "Three French Hens",
+          "pnt": 12
+        },
+        {
+          "ans": "Two Turtle Doves",
+          "pnt": 10
+        },
+        {
+          "ans": "Five Golden Rings",
+          "pnt": 6
+        },
+        {
+          "ans": "Partridge In A Pear Tree",
+          "pnt": 4
+        }
+      ]
+    },
+    {
+      "question": "Guy's Favorite Restaurant/Foods",
       "multiply": 2,
       "answers": [
         {
@@ -225,20 +241,16 @@
           "pnt": 22
         },
         {
-          "ans": "Com Tam",
+          "ans": "Pho",
           "pnt": 14
         },
         {
-          "ans": "Beef Kho",
+          "ans": "Bun Bo Hue",
           "pnt": 12
         },
         {
-          "ans": "Pho",
+          "ans": "Com Tam",
           "pnt": 8
-        },
-        {
-          "ans": "Bun Bo Hue",
-          "pnt": 6
         }
       ]
     },
@@ -247,27 +259,27 @@
       "multiply": 3,
       "answers": [
         {
-          "ans": "Vegas while underage",
+          "ans": "Taiwan",
           "pnt": 34
         },
         {
-          "ans": "Vegas while of age",
+          "ans": "Seattle",
           "pnt": 20
         },
         {
-          "ans": "Seattle",
+          "ans": "Lake Tahoe",
           "pnt": 14
         },
         {
-          "ans": "Taiwan",
+          "ans": "Blackhawk",
           "pnt": 12
         },
         {
-          "ans": "Blackhawk",
+          "ans": "Vegas while of age",
           "pnt": 8
         },
         {
-          "ans": "Lake Tahoe",
+          "ans": "Vegas while underage",
           "pnt": 6
         }
       ]
