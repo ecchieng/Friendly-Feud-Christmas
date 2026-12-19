@@ -101,6 +101,11 @@ export function TeamSettings({ game, send, setGame }: TeamSettingsProps) {
       { length: count },
       (_, i) => updatedGame.teams[i] ?? { name: DEFAULT_TEAM_NAMES[i], points: 0, mistakes: 0 }
     );
+    // Players and host buzzes on a removed team go back to picking a team.
+    Object.values(updatedGame.registeredPlayers ?? {}).forEach((player) => {
+      if (player.team != null && player.team >= count) player.team = null;
+    });
+    updatedGame.buzzed = (updatedGame.buzzed ?? []).filter((buzz) => buzz.team == null || buzz.team < count);
     // Answers scored by a removed team must not be charged to a team added later in its place.
     updatedGame.rounds?.forEach((round) =>
       round.answers.forEach((answer) => {

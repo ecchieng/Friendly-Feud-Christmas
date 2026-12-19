@@ -11,28 +11,25 @@ interface HostBuzzerPageProps {
 
 export default function HostBuzzersPage({ game, send, buzzed }: HostBuzzerPageProps) {
   const { t } = useTranslation();
-  let buzzColors = ["bg-failure-500", "bg-primary-500"];
-  const writingDirection = ["[writing-mode:vertical-lr]", "[writing-mode:vertical-lr] rotate-180"];
-  if (buzzed) {
-    buzzColors = ["bg-secondary-900", "bg-secondary-900"];
-  }
+  const teamCount = game?.teams.length ?? 2;
+  const twoTeams = teamCount === 2;
+  const teamColors = ["bg-failure-500", "bg-primary-500", "bg-success-700", "bg-warning-700", "bg-primary-900"];
+  // With two teams each side faces its team across the table
+  const writingDirection = twoTeams ? ["[writing-mode:vertical-lr]", "[writing-mode:vertical-lr] rotate-180"] : [];
+  const buzzedTeam = game?.buzzed[0]?.team;
 
   const triggerBuzzKeyPress = useCallback(
     (evt: KeyboardEvent) => {
       if (buzzed) {
         return;
       }
-      if (evt.key == "j") {
-        send({ action: WSAction.BUZZER_SCREEN_BUZZ, team: 0 });
-        return;
+      // J and K buzz for the first two teams, number keys for any team
+      const team = evt.key === "j" ? 0 : evt.key === "k" ? 1 : parseInt(evt.key) - 1;
+      if (team >= 0 && team < teamCount) {
+        send({ action: WSAction.BUZZER_SCREEN_BUZZ, team });
       }
-      if (evt.key == "k") {
-        send({ action: WSAction.BUZZER_SCREEN_BUZZ, team: 1 });
-        return;
-      }
-      return;
     },
-    [buzzed, send]
+    [buzzed, send, teamCount]
   );
 
   useEffect(() => {
@@ -44,39 +41,42 @@ export default function HostBuzzersPage({ game, send, buzzed }: HostBuzzerPagePr
       {buzzed ? (
         <div className="absolute z-50 flex min-h-screen min-w-full items-center justify-center">
           <div id="buzzersInfo" className="rounded-xl bg-warning-900 p-5 text-6xl capitalize text-white">
-            {game && game.buzzed[0]?.team !== undefined
-              ? getTeamDisplayName(game.teams[game.buzzed[0].team].name, game.buzzed[0].team, t)
+            {game && buzzedTeam != null && game.teams[buzzedTeam]
+              ? getTeamDisplayName(game.teams[buzzedTeam].name, buzzedTeam, t)
               : ""}
           </div>
         </div>
       ) : null}
-      <div className="flex min-h-screen flex-row justify-between space-x-12 p-5">
-        {Array(2)
-          .fill(1)
-          .map((_, i) => (
-            <button
-              key={i}
-              id={`buzzersButtonTeam${i}`}
-              className={`
-                  ${buzzColors[i]}
-                  ${writingDirection[i]}
+      <div
+        className={`grid min-h-screen p-5 ${twoTeams ? "gap-12" : "gap-5"}`}
+        style={{
+          gridTemplateColumns: `repeat(${teamCount <= 3 ? teamCount : Math.ceil(teamCount / 2)}, minmax(0, 1fr))`,
+        }}
+      >
+        {Array.from({ length: teamCount }, (_, i) => i).map((i) => (
+          <button
+            key={i}
+            id={`buzzersButtonTeam${i}`}
+            className={`
+                  ${buzzed ? "bg-secondary-900" : teamColors[i]}
+                  ${writingDirection[i] ?? ""}
                   w-full
-                  rounded-full
+                  ${twoTeams ? "rounded-full" : "rounded-3xl"}
                   text-6xl
                   font-extrabold
                   capitalize
                   text-white
               `}
-              onClick={() => {
-                if (buzzed) {
-                  return;
-                }
-                send({ action: WSAction.BUZZER_SCREEN_BUZZ, team: i });
-              }}
-            >
-              {game ? getTeamDisplayName(game.teams[i].name, i, t) : ""}
-            </button>
-          ))}
+            onClick={() => {
+              if (buzzed) {
+                return;
+              }
+              send({ action: WSAction.BUZZER_SCREEN_BUZZ, team: i });
+            }}
+          >
+            {game?.teams[i] ? getTeamDisplayName(game.teams[i].name, i, t) : ""}
+          </button>
+        ))}
       </div>
     </>
   );

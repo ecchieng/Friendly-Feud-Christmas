@@ -161,7 +161,7 @@ export default function GamePage() {
             setBuzzed({
               id: "",
               name: "",
-              team_name: newGameData.teams[buzzerInfo.team].name,
+              team_name: newGameData.teams[buzzerInfo.team]?.name ?? "",
             });
           } else {
             console.warn("Buzzed user or team not found:", buzzerInfo, newGameData);

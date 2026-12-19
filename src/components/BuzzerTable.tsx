@@ -34,7 +34,7 @@ export default function BuzzerTable({ game }: BuzzerTableProps) {
               const player = game.registeredPlayers[buzz.id];
               const teamIndex = player?.team;
 
-              if (player && typeof teamIndex === "number" && teamIndex >= 0 && teamIndex < 2) {
+              if (player && typeof teamIndex === "number" && teamIndex >= 0 && teamIndex < game.teams.length) {
                 const team = game.teams[teamIndex];
                 if (team?.name) {
                   teamName = team.name;

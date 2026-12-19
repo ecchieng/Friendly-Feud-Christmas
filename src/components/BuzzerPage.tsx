@@ -238,13 +238,12 @@ export default function BuzzerPage({ ws, game, id, setGame, room, setTeam, team 
                   <p className="p-2 italic text-secondary-900">{t("buzzer is reset between rounds")}</p>
                 </div>
                 {/* END Buzzer Section TODO replace with function*/}
-                <div className="flex w-full justify-around">
-                  <div className="w-2/5">
-                    <TeamName game={game} team={0} />
-                  </div>
-                  <div className="w-2/5">
-                    <TeamName game={game} team={1} />
-                  </div>
+                <div className="flex w-full flex-wrap justify-around gap-y-4">
+                  {game.teams.map((_, teamIndex) => (
+                    <div key={`team-${teamIndex}`} className={game.teams.length === 2 ? "w-2/5" : "w-[30%]"}>
+                      <TeamName game={game} team={teamIndex} />
+                    </div>
+                  ))}
                 </div>
                 <div className="w-full grow space-y-2 rounded border-4 text-center">
                   <div className="flex flex-col">
@@ -253,7 +252,7 @@ export default function BuzzerPage({ ws, game, id, setGame, room, setTeam, team 
                       const teamIndex = player?.team;
 
                       let teamName = t("Team not found");
-                      if (teamIndex != null) {
+                      if (teamIndex != null && game.teams[teamIndex]) {
                         teamName = game.teams[teamIndex].name;
                       }
 
@@ -351,10 +350,12 @@ export default function BuzzerPage({ ws, game, id, setGame, room, setTeam, team 
 
               <div className="flex flex-col gap-3">
                 <h1 className="text-center text-2xl capitalize text-foreground">
-                  {team != null ? getTeamDisplayName(game.teams[team].name, team, t) : t("pick your team")}
+                  {team != null && game.teams[team]
+                    ? getTeamDisplayName(game.teams[team].name, team, t)
+                    : t("pick your team")}
                 </h1>
                 <div className="grid grid-cols-2 gap-3">
-                  {[0, 1].map((teamIndex) => (
+                  {game.teams.map((teamData, teamIndex) => (
                     <button
                       key={teamIndex}
                       id={`joinTeam${teamIndex + 1}`}
@@ -364,18 +365,18 @@ export default function BuzzerPage({ ws, game, id, setGame, room, setTeam, team 
                       }`}
                       onClick={() => setTeam(teamIndex)}
                     >
-                      {getTeamDisplayName(game.teams[teamIndex].name, teamIndex, t)}
+                      {getTeamDisplayName(teamData.name, teamIndex, t)}
                     </button>
                   ))}
                 </div>
                 <button
                   id="registerBuzzerButton"
-                  disabled={team === null}
+                  disabled={team === null || !game.teams[team]}
                   className={`w-full rounded-lg bg-success-200 py-5 text-xl font-bold uppercase hover:shadow-md ${
-                    team === null ? "cursor-not-allowed opacity-50 hover:shadow-none" : ""
+                    team === null || !game.teams[team] ? "cursor-not-allowed opacity-50 hover:shadow-none" : ""
                   }`}
                   onClick={() => {
-                    if (team != null) {
+                    if (team != null && game.teams[team]) {
                       send({ action: "registerbuzz", team: team });
                     }
                   }}

@@ -200,7 +200,7 @@
   "help": "ayuda",
   "host password": "contraseña del anfitrión",
   "Buzzer tablet": "Tableta de timbres",
-  "Each team taps their side of the screen, or presses J or K on a keyboard, to buzz.": "Cada equipo toca su lado de la pantalla, o presiona J o K en un teclado, para tocar el timbre.",
+  "Each team taps their button, or presses its number on a keyboard (J and K also work for the first two teams), to buzz.": "Cada equipo toca su botón, o pulsa su número en un teclado (J y K también sirven para los dos primeros equipos), para usar el timbre.",
   "Optional: use a tablet as the buzzer": "Opcional: usa una tableta como timbre",
   "Type the host password": "Escribe la contraseña del anfitrión",
   "Want one shared buzzer screen instead of phones? On a tablet or laptop:": "¿Quieres una sola pantalla de timbres compartida en lugar de teléfonos? En una tableta o portátil:",

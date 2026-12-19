@@ -15,7 +15,7 @@ class HostBuzzerPage {
   constructor(page: Page) {
     this.page = page;
     this.buzzersInfo = page.getByTestId("buzzersInfo");
-    this.buzzerButtons = Array.from({ length: 2 }, (_, i) => ({
+    this.buzzerButtons = Array.from({ length: 5 }, (_, i) => ({
       button: page.getByTestId(`buzzersButtonTeam${i}`),
     }));
     this.buzzersPasswordInput = page.getByTestId("buzzersPasswordInput");

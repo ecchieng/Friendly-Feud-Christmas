@@ -37,7 +37,11 @@ export default function HostBuzzerHelp({ room, hostPassword, passwordId }: HostB
             {hostPassword}
           </span>
         </li>
-        <li>{t("Each team taps their side of the screen, or presses J or K on a keyboard, to buzz.")}</li>
+        <li>
+          {t(
+            "Each team taps their button, or presses its number on a keyboard (J and K also work for the first two teams), to buzz."
+          )}
+        </li>
       </ol>
     </div>
   );

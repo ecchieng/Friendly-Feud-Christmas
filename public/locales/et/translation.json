@@ -199,7 +199,7 @@
   "help": "abi",
   "host password": "mängujuhi parool",
   "Buzzer tablet": "Summeri tahvelarvuti",
-  "Each team taps their side of the screen, or presses J or K on a keyboard, to buzz.": "Summeri vajutamiseks puudutab iga tiim oma poolt ekraanist või vajutab klaviatuuril J või K.",
+  "Each team taps their button, or presses its number on a keyboard (J and K also work for the first two teams), to buzz.": "Iga tiim vajutab oma nuppu või klaviatuuril oma numbrit (esimesel kahel tiimil töötavad ka J ja K), et summerit vajutada.",
   "Optional: use a tablet as the buzzer": "Valikuline: kasuta tahvelarvutit summerina",
   "Type the host password": "Sisesta mängujuhi parool",
   "Want one shared buzzer screen instead of phones? On a tablet or laptop:": "Soovid telefonide asemel üht ühist summeriekraani? Tahvel- või sülearvutis:",

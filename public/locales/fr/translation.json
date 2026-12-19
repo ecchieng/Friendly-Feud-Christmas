@@ -199,7 +199,7 @@
   "help": "aide",
   "host password": "mot de passe de la régie",
   "Buzzer tablet": "Tablette buzzer",
-  "Each team taps their side of the screen, or presses J or K on a keyboard, to buzz.": "Pour buzzer, chaque équipe touche son côté de l'écran ou appuie sur J ou K sur un clavier.",
+  "Each team taps their button, or presses its number on a keyboard (J and K also work for the first two teams), to buzz.": "Chaque équipe touche son bouton, ou appuie sur son numéro au clavier (J et K marchent aussi pour les deux premières équipes), pour buzzer.",
   "Optional: use a tablet as the buzzer": "Facultatif : utiliser une tablette comme buzzer",
   "Type the host password": "Tapez le mot de passe de la régie",
   "Want one shared buzzer screen instead of phones? On a tablet or laptop:": "Vous préférez un seul écran de buzzers partagé plutôt que des téléphones ? Sur une tablette ou un ordinateur portable :",
